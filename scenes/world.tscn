@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b66vto4yyg4j1"]
 
 [ext_resource type="PackedScene" uid="uid://dvnfdhlc8tet1" path="res://assets/models/heyang_center.glb" id="1_nnsk1"]
+[ext_resource type="PackedScene" uid="uid://c8f1tbca3yrjr" path="res://scenes/player.tscn" id="1_rwgxs"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tsg2x"]
 
@@ -22,6 +23,9 @@ agent_max_climb = 0.65
 
 [node name="World" type="Node3D" unique_id=849662361]
 
+[node name="Player" parent="." unique_id=944209349 instance=ExtResource("1_rwgxs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1542834124]
 transform = Transform3D(0.8660254, -0.35355338, 0.35355338, 0, 0.70710677, 0.70710677, -0.5, -0.6123724, 0.6123724, 0, 0, 0)
 light_energy = 1.2
@@ -31,7 +35,7 @@ shadow_enabled = true
 environment = SubResource("Environment_w3nqi")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1019662883]
-transform = Transform3D(1, 0, 0, 0, 0.92718387, 0.37460658, 0, -0.37460658, 0.92718387, 0, 14, 28)
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 3.5, 7)
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1206464919]
 navigation_mesh = SubResource("NavigationMesh_w3nqi")
