@@ -1,10 +1,6 @@
 [gd_scene format=3 uid="uid://b66vto4yyg4j1"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_w3nqi"]
-size = Vector3(20, 1, 20)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_w3nqi"]
-size = Vector3(20, 1, 20)
+[ext_resource type="PackedScene" uid="uid://dvnfdhlc8tet1" path="res://assets/models/heyang_center.glb" id="1_nnsk1"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tsg2x"]
 
@@ -14,6 +10,9 @@ sky_material = SubResource("ProceduralSkyMaterial_tsg2x")
 [sub_resource type="Environment" id="Environment_w3nqi"]
 background_mode = 2
 sky = SubResource("Sky_adjfh")
+tonemap_mode = 3
+fog_enabled = true
+fog_density = 0.002
 
 [sub_resource type="BoxMesh" id="BoxMesh_adjfh"]
 
@@ -21,22 +20,18 @@ sky = SubResource("Sky_adjfh")
 
 [node name="World" type="Node3D" unique_id=849662361]
 
-[node name="Ground" type="StaticBody3D" parent="." unique_id=1414729496]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=386076003]
-mesh = SubResource("BoxMesh_w3nqi")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1657785972]
-shape = SubResource("BoxShape3D_w3nqi")
+[node name="heyangMap" parent="." unique_id=675854931 instance=ExtResource("1_nnsk1")]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1542834124]
 transform = Transform3D(0.8660254, -0.35355338, 0.35355338, 0, 0.70710677, 0.70710677, -0.5, -0.6123724, 0.6123724, 0, 0, 0)
+light_energy = 1.2
+shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=892496402]
 environment = SubResource("Environment_w3nqi")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1019662883]
-transform = Transform3D(1, 0, 0, 0, 0.90630776, 0.42261827, 0, -0.42261827, 0.90630776, 0, 6, 12)
+transform = Transform3D(1, 0, 0, 0, 0.92718387, 0.37460658, 0, -0.37460658, 0.92718387, 0, 14, 28)
 
 [node name="TextBox" type="RigidBody3D" parent="." unique_id=1236051160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
