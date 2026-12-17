@@ -14,13 +14,13 @@ tonemap_mode = 3
 fog_enabled = true
 fog_density = 0.002
 
-[sub_resource type="BoxMesh" id="BoxMesh_adjfh"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_adjfh"]
+[sub_resource type="NavigationMesh" id="NavigationMesh_w3nqi"]
+vertices = PackedVector3Array(-29, 6.5, -24.25, -29.25, 6.5, -31.5, -30.75, 6.5, -31.5, -30.75, 6.5, 31.5, -29.25, 6.5, 31.5, 4.25, 0.5, -21, 4, 0.5, -22, -3.75, 0.5, -22, -4.25, 0.5, -21, -28, 0.5, 31.5, 28.25, 0.5, 31.5, -6.5240364, 1, -6.4960327, -7.97871, 0.5, -3.49938, -6.5185165, 1, -2.0235882, -8.013119, 0.5, 0.98898697, -6.4978905, 1, 2.4977417, -8.017433, 0.5, 5.515251, -6.4971676, 1, 7.0069656, -6.476902, 0.5, 8.498684, -3.506878, 0.5, 8.520657, 1.0010262, 1, -6.4910965, -4.9941807, 0.5, -7.9778767, 0.9958687, 0.5, -7.9839287, -1.9921303, 1, 6.989929, 0.9981575, 0.5, 8.50362, 0.9778938, 1, 7.011902, 4.0181847, 0.5, 8.475594, 5.5060616, 1, -6.508135, 5.500904, 0.5, -8.000967, 6.9910736, 1, -6.4971485, 8.506424, 0.5, -3.4785233, 6.9869995, 1, 0.9988556, 8.51746, 0.5, 4.016369, 5.482929, 1, 6.9948616, 6.988205, 0.5, 8.497566, -4.989023, 1, -6.4850445, -6.479191, 0.5, -7.988865, 6.985916, 0.5, -7.9899807, -6, 0.5, -22.75, -5, 0.5, -23, -5, 0.5, -31.5, -28, 0.5, -31.5, 5, 0.5, -31.5, 5, 0.5, -23, 6.25, 0.5, -22.5, 28.25, 0.5, -31.5, 5.75, 0.5, -21, -5.75, 0.5, -21, 4, 0.5, -22.75, -4.25, 0.5, -23, 31, 6.5, -24.25, 30.75, 6.5, -31.5, 29.25, 6.5, -31.5, 29.25, 6.5, 31.5, 30.75, 6.5, 31.5, -30.5, 0.5, -31.25, -30.5, 0.5, 31.25, -29.25, 0.5, 31.25, -29.25, 0.5, -31.25, 29.5, 0.5, -31.25, 29.5, 0.5, 31.25, 30.75, 0.5, 31.25, 30.75, 0.5, -31.25, -6.5, 9.5, -23, -6.5, 9.5, -21, 6.5, 9.5, -21, 6.5, 9.5, -23)
+polygons = [PackedInt32Array(1, 0, 2), PackedInt32Array(2, 0, 4), PackedInt32Array(2, 4, 3), PackedInt32Array(5, 7, 6), PackedInt32Array(9, 24, 10), PackedInt32Array(10, 30, 5), PackedInt32Array(5, 8, 7), PackedInt32Array(8, 12, 9), PackedInt32Array(24, 26, 10), PackedInt32Array(9, 19, 24), PackedInt32Array(30, 37, 5), PackedInt32Array(10, 32, 30), PackedInt32Array(5, 22, 8), PackedInt32Array(12, 14, 9), PackedInt32Array(8, 36, 12), PackedInt32Array(26, 34, 10), PackedInt32Array(24, 25, 26), PackedInt32Array(19, 23, 24), PackedInt32Array(9, 18, 19), PackedInt32Array(37, 28, 5), PackedInt32Array(30, 29, 37), PackedInt32Array(32, 31, 30), PackedInt32Array(10, 34, 32), PackedInt32Array(22, 21, 8), PackedInt32Array(5, 28, 22), PackedInt32Array(14, 16, 9), PackedInt32Array(12, 13, 14), PackedInt32Array(36, 11, 12), PackedInt32Array(8, 21, 36), PackedInt32Array(26, 33, 34), PackedInt32Array(25, 33, 26), PackedInt32Array(24, 23, 25), PackedInt32Array(19, 17, 23), PackedInt32Array(18, 17, 19), PackedInt32Array(9, 16, 18), PackedInt32Array(37, 27, 28), PackedInt32Array(29, 27, 37), PackedInt32Array(30, 27, 29), PackedInt32Array(31, 27, 30), PackedInt32Array(32, 33, 31), PackedInt32Array(34, 33, 32), PackedInt32Array(22, 35, 21), PackedInt32Array(28, 27, 22), PackedInt32Array(14, 15, 16), PackedInt32Array(13, 15, 14), PackedInt32Array(12, 35, 13), PackedInt32Array(11, 35, 12), PackedInt32Array(36, 35, 11), PackedInt32Array(21, 35, 36), PackedInt32Array(25, 31, 33), PackedInt32Array(23, 15, 25), PackedInt32Array(17, 15, 23), PackedInt32Array(18, 16, 17), PackedInt32Array(31, 20, 27), PackedInt32Array(22, 20, 35), PackedInt32Array(27, 20, 22), PackedInt32Array(15, 17, 16), PackedInt32Array(13, 20, 15), PackedInt32Array(35, 20, 13), PackedInt32Array(25, 20, 31), PackedInt32Array(15, 20, 25), PackedInt32Array(39, 38, 40), PackedInt32Array(40, 38, 41), PackedInt32Array(43, 42, 44), PackedInt32Array(44, 42, 45), PackedInt32Array(5, 46, 10), PackedInt32Array(9, 47, 8), PackedInt32Array(38, 47, 41), PackedInt32Array(41, 47, 9), PackedInt32Array(44, 45, 46), PackedInt32Array(46, 45, 10), PackedInt32Array(48, 6, 7), PackedInt32Array(7, 49, 48), PackedInt32Array(48, 49, 43), PackedInt32Array(43, 49, 42), PackedInt32Array(42, 49, 40), PackedInt32Array(49, 39, 40), PackedInt32Array(51, 50, 52), PackedInt32Array(52, 50, 54), PackedInt32Array(52, 54, 53), PackedInt32Array(58, 57, 55), PackedInt32Array(55, 57, 56), PackedInt32Array(62, 61, 59), PackedInt32Array(59, 61, 60), PackedInt32Array(66, 65, 63), PackedInt32Array(63, 65, 64)]
+agent_height = 1.8
+agent_max_climb = 0.65
 
 [node name="World" type="Node3D" unique_id=849662361]
-
-[node name="heyangMap" parent="." unique_id=675854931 instance=ExtResource("1_nnsk1")]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1542834124]
 transform = Transform3D(0.8660254, -0.35355338, 0.35355338, 0, 0.70710677, 0.70710677, -0.5, -0.6123724, 0.6123724, 0, 0, 0)
@@ -33,11 +33,7 @@ environment = SubResource("Environment_w3nqi")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1019662883]
 transform = Transform3D(1, 0, 0, 0, 0.92718387, 0.37460658, 0, -0.37460658, 0.92718387, 0, 14, 28)
 
-[node name="TextBox" type="RigidBody3D" parent="." unique_id=1236051160]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1206464919]
+navigation_mesh = SubResource("NavigationMesh_w3nqi")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="TextBox" unique_id=1790589680]
-mesh = SubResource("BoxMesh_adjfh")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="TextBox" unique_id=1105945713]
-shape = SubResource("BoxShape3D_adjfh")
+[node name="heyangMap" parent="NavigationRegion3D" unique_id=675854931 instance=ExtResource("1_nnsk1")]
